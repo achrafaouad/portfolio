@@ -152,6 +152,24 @@ export function ContactSection({ lang }: ContactSectionProps) {
                 </div>
               </div>
 
+              {/* GitHub */}
+              <div className="flex items-center justify-between gap-4 py-4">
+                <div className="min-w-0">
+                  <dt className="text-xs text-zinc-500 dark:text-zinc-400">GitHub</dt>
+                  <dd className="mt-0.5 truncate text-sm font-medium text-zinc-950 dark:text-zinc-100">
+                    <a
+                      href={PROFILE.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 transition-colors hover:text-emerald-700 dark:hover:text-[#1ee0a8]"
+                    >
+                      github.com/achrafaouad
+                      <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
+                    </a>
+                  </dd>
+                </div>
+              </div>
+
               {/* Location */}
               <div className="py-4">
                 <dt className="text-xs text-zinc-500 dark:text-zinc-400">

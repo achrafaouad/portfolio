@@ -18,6 +18,14 @@ export function Footer({ lang }: FooterProps) {
 
         <div className="flex items-center gap-5">
           <a
+            href={PROFILE.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-zinc-950 dark:hover:text-white"
+          >
+            GitHub
+          </a>
+          <a
             href={PROFILE.linkedinUrl}
             target="_blank"
             rel="noopener noreferrer"

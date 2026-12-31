@@ -34,7 +34,7 @@ export const PROFILE = {
   phoneHref: '+212639011521',
   linkedinHandle: '@achrafaouad7',
   linkedinUrl: 'https://www.linkedin.com/in/achrafaouad7',
-  githubUrl: '',
+  githubUrl: 'https://github.com/achrafaouad',
   bio: {
     en: 'I hold a State Engineering degree in Geoinformation (FSTT) and an Oracle Certified Professional: Java SE 17 credential. Since 2022, I have designed and shipped full-stack Java/Spring Boot, Angular, React, and PostGIS applications for national infrastructure programs, public-sector institutions, and group-wide digital transformation.',
     fr: "Titulaire d'un Diplôme d'Ingénieur d'État en Géoinformation (FSTT) et certifié Oracle Java SE 17 (OCP), je conçois et déploie depuis 2022 des applications Full-Stack Java/Spring Boot, Angular, React et PostGIS pour des grands programmes d'infrastructure, des institutions publiques et des projets de transformation digitale.",

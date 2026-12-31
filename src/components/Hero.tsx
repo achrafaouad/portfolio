@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { ArrowUpRight, Linkedin, Mail } from 'lucide-react';
+import { ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
 import { PROFILE, UI_COPY } from '../data/portfolioData';
 import type { Language } from '../types/portfolio';
 import { getTechBrand } from './TechLogo';
@@ -299,6 +299,16 @@ export function Hero({ lang, onOpenResume }: HeroProps) {
               >
                 <Linkedin className="h-3.5 w-3.5" />
                 <span>LinkedIn</span>
+                <ArrowUpRight className="h-3 w-3 opacity-60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
+              <a
+                href={PROFILE.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-1.5 transition-colors hover:text-emerald-700 dark:hover:text-[#1ee0a8]"
+              >
+                <Github className="h-3.5 w-3.5" />
+                <span>GitHub</span>
                 <ArrowUpRight className="h-3 w-3 opacity-60 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
               <a
