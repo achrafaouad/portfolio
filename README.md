@@ -11,20 +11,20 @@ npm.cmd install
 npm.cmd run dev
 ```
 
-Build for production:
+## Deploy to GitHub Pages (From `gh-pages` Branch)
 
-```powershell
-npm.cmd run build
-npm.cmd run preview
-```
+1. Run the deploy command to build `dist/` and push it to the `gh-pages` branch:
 
-## GitHub Pages Deployment
+   ```powershell
+   npm.cmd run deploy
+   ```
 
-Deployment is automated via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) on every push to `main`:
+2. On GitHub, open **Settings → Pages**:
+   - **Source:** `Deploy from a branch`
+   - **Branch:** `gh-pages` and **`/ (root)`**
+   - Click **Save**
 
-1. In your GitHub repository, open **Settings → Pages**.
-2. Under **Build and deployment → Source**, choose **GitHub Actions**.
-3. Push to `main` (or trigger **Deploy Portfolio to GitHub Pages** manually from the **Actions** tab).
+Your portfolio will be live at **https://achrafaouad.github.io/portfolio/** within ~1 minute.
 
 ## Customization
 
