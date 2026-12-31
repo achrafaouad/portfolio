@@ -11,8 +11,8 @@ import type {
 export const PROFILE = {
   name: 'Achraf Aouad',
   initials: 'AA',
-  avatarPath: '/profile.jpg',
-  heroCutoutPath: '/profile-cutout.png',
+  avatarPath: `${import.meta.env.BASE_URL}profile.jpg`,
+  heroCutoutPath: `${import.meta.env.BASE_URL}profile-cutout.png`,
   role: {
     en: 'Software Engineer · Java / Spring Boot & Web GIS',
     fr: 'Ingénieur Logiciel · Java / Spring Boot & Web SIG',
